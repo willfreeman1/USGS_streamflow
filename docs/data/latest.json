@@ -1,15 +1,15 @@
 {
-  "end_date": "2026-11-23",
+  "end_date": "2026-11-30",
   "installed_through": "2020-09-21",
   "promote": false,
-  "locked_recall": 0.6669942392409353,
-  "persistence_recall": 0.5152151812944764,
-  "recall_gap": 0.15177905794645885,
-  "locked_false_alarm_rate": 0.16353043067475,
-  "flow_shift": 0.1662408173469107,
+  "locked_recall": 0.6656326697572947,
+  "persistence_recall": 0.5156122170711753,
+  "recall_gap": 0.1500204526861194,
+  "locked_false_alarm_rate": 0.16336470069868445,
+  "flow_shift": 0.16792927940645647,
   "watch": false,
-  "n": 156520,
-  "n_drought": 29510,
+  "n": 156432,
+  "n_drought": 29336,
   "gap_line": 0.1,
   "shift_watch": 0.2
 }
